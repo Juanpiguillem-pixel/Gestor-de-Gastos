@@ -1,4 +1,4 @@
-# 💰 Gestor de gastos por consola
+# Gestor de gastos por consola
 
 Aplicación de línea de comandos en **Python** para registrar gastos personales, consultarlos y analizarlos por categoría y por mes. Los datos se guardan en un archivo **CSV**, así que no se pierden al cerrar el programa.
 
