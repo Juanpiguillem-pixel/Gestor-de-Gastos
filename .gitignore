@@ -1,0 +1,11 @@
+# Datos personales: no se suben a GitHub (usá gastos_ejemplo.csv para probar)
+gastos.csv
+
+# Archivos que genera Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Entornos virtuales
+venv/
+.venv/
